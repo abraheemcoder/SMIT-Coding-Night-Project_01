@@ -1,0 +1,221 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base */
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f4efe7;
+  color: #1e1e1e;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.logo-icon {
+  width: 38px;
+  height: 38px;
+  background: #1f8a70;
+  color: #fff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #666;
+}
+
+nav a.active {
+  color: #1f8a70;
+}
+
+/* Layout */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px 40px;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #123c36, #1f8a70);
+  color: #fff;
+  padding: 40px;
+  border-radius: 24px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.hero h1 {
+  font-size: 34px;
+  margin: 10px 0;
+}
+
+.subtext {
+  opacity: 0.9;
+}
+
+/* Tags */
+.tags {
+  margin: 10px 0;
+}
+
+.tags span {
+  background: #eaeaea;
+  color: #555;
+  padding: 6px 12px;
+  border-radius: 14px;
+  font-size: 12px;
+  margin-right: 6px;
+}
+
+.tags span.active {
+  background: #1f8a70;
+  color: white;
+}
+
+.tags.small span {
+  font-size: 11px;
+}
+
+/* Content Layout */
+.content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+  transition: 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* Labels */
+.label {
+  font-size: 12px;
+  color: #888;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+/* Buttons */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 12px 18px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button.primary {
+  background: linear-gradient(135deg, #1f8a70, #2bbf9b);
+  color: white;
+}
+
+button.secondary {
+  background: #eee;
+  color: #333;
+}
+
+/* Users */
+.user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Avatar */
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #bbb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+.avatar.orange {
+  background: #f39c12;
+}
+
+.avatar.dark {
+  background: #2c3e50;
+}
+
+/* Helpers */
+.helper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f8f8;
+  padding: 12px;
+  border-radius: 14px;
+  margin-top: 10px;
+}
+
+.helper-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.helper p {
+  font-size: 13px;
+  color: #555;
+}
+
+/* Trust Badge */
+.trust {
+  background: #e3f3ef;
+  color: #1f8a70;
+  padding: 6px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 24px;
+  }
+}

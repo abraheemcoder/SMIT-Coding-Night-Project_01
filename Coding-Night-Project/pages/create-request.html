@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Request - HelpHub AI</title>
+  <link rel="stylesheet" href="../css/create-request.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <div class="logo-icon">H</div>
+      <span>HelpHub AI</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#">Dashboard</a>
+      <a href="#">Explore</a>
+      <a href="#" class="active">Create Request</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="label">CREATE REQUEST</p>
+    <h1>Turn a rough problem into a clear help request.</h1>
+    <p class="subtext">
+      Use built-in AI suggestions for category, urgency, tags, and a stronger description rewrite.
+    </p>
+  </section>
+
+  <!-- MAIN -->
+  <main class="container">
+
+    <!-- LEFT: FORM -->
+    <div class="card form-card">
+      <form>
+
+        <label>Title</label>
+        <input type="text" placeholder="Need review on my JavaScript quiz app before submission">
+
+        <label>Description</label>
+        <textarea placeholder="Explain the challenge, your current progress, deadline, and what kind of help would be useful."></textarea>
+
+        <div class="row">
+          <div>
+            <label>Tags</label>
+            <input type="text" placeholder="JavaScript, Debugging, Review">
+          </div>
+
+          <div>
+            <label>Category</label>
+            <select>
+              <option>Web Development</option>
+              <option>Design</option>
+              <option>AI</option>
+            </select>
+          </div>
+        </div>
+
+        <label>Urgency</label>
+        <select>
+          <option>Low</option>
+          <option>Medium</option>
+          <option selected>High</option>
+        </select>
+
+        <div class="actions">
+          <button type="button" class="btn secondary">Apply AI suggestions</button>
+          <button type="submit" class="btn primary">Publish request</button>
+        </div>
+
+      </form>
+    </div>
+
+    <!-- RIGHT: AI PANEL -->
+    <div class="card ai-card">
+      <p class="label">AI ASSISTANT</p>
+      <h2>Smart request guidance</h2>
+
+      <div class="ai-item">
+        <span>Suggested category</span>
+        <strong>Community</strong>
+      </div>
+
+      <div class="ai-item">
+        <span>Detected urgency</span>
+        <strong>Low</strong>
+      </div>
+
+      <div class="ai-item">
+        <span>Suggested tags</span>
+        <p class="muted">Add more detail for smarter tags</p>
+      </div>
+
+      <div class="ai-item">
+        <span>Rewrite suggestion</span>
+        <p class="muted">Start describing the challenge to generate a stronger version.</p>
+      </div>
+    </div>
+
+  </main>
+
+</body>
+</html>
