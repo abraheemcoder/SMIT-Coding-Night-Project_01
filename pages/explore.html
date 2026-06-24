@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Explore - HelpHub AI</title>
+  <link rel="stylesheet" href="../css/explore.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">
+    <div class="logo-circle">H</div>
+    <span>HelpHub AI</span>
+  </div>
+
+  <nav class="nav-links">
+    <a href="#">Dashboard</a>
+    <a href="#" class="active">Explore</a>
+    <a href="#">Leaderboard</a>
+    <a href="#">Notifications</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <p class="label">EXPLORE / FEED</p>
+  <h1>Browse help requests with filterable community context.</h1>
+  <p class="desc">Filter by category, urgency, skills, and location to surface the best matches.</p>
+</section>
+
+<!-- MAIN -->
+<section class="main">
+
+  <!-- FILTERS -->
+  <div class="filters">
+    <p class="label green">FILTERS</p>
+    <h2>Refine the feed</h2>
+
+    <label>Category</label>
+    <select>
+      <option>All categories</option>
+    </select>
+
+    <label>Urgency</label>
+    <select>
+      <option>All urgency levels</option>
+    </select>
+
+    <label>Skills</label>
+    <input type="text" placeholder="React, Figma, Git/Github">
+
+    <label>Location</label>
+    <input type="text" placeholder="Karachi, Lahore, Remote">
+  </div>
+
+  <!-- FEED -->
+  <div class="feed">
+
+    <!-- CARD -->
+    <div class="card">
+      <div class="tags">
+        <span class="tag">Web Development</span>
+        <span class="tag red">High</span>
+        <span class="tag green">Solved</span>
+      </div>
+      <h3>Need help</h3>
+      <p>help needed</p>
+      <div class="bottom">
+        <span>Ayesha Khan • Karachi</span>
+        <button class="btn">Open details</button>
+      </div>
+    </div>
+
+    <!-- CARD -->
+    <div class="card">
+      <div class="tags">
+        <span class="tag">Web Development</span>
+        <span class="tag red">High</span>
+        <span class="tag green">Solved</span>
+      </div>
+      <h3>Need help making my portfolio responsive before demo day</h3>
+      <p>My HTML/CSS portfolio breaks on tablets and I need layout guidance.</p>
+
+      <div class="skills">
+        <span>HTML/CSS</span>
+        <span>Responsive</span>
+        <span>Portfolio</span>
+      </div>
+
+      <div class="bottom">
+        <span>Sara Noor • Karachi</span>
+        <button class="btn">Open details</button>
+      </div>
+    </div>
+
+    <!-- CARD -->
+    <div class="card">
+      <div class="tags">
+        <span class="tag">Design</span>
+        <span class="tag">Medium</span>
+        <span class="tag green">Open</span>
+      </div>
+      <h3>Looking for Figma feedback on a volunteer event poster</h3>
+      <p>I have a draft poster and want better hierarchy and spacing.</p>
+
+      <div class="skills">
+        <span>Figma</span>
+        <span>Poster</span>
+        <span>Design Review</span>
+      </div>
+
+      <div class="bottom">
+        <span>Ayesha Khan • Lahore</span>
+        <button class="btn">Open details</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
